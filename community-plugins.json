@@ -36468,5 +36468,9 @@
     "author": "SaintByte",
     "description": "Checker Spell by Mistal AI. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "saintbyte/obsidian_mistal_spell_checker"
-  }
+  },
+  "brax": {
+"repo": "Im-Hugo/obsidian-brax",
+"branch": "main"
+}
 ]
